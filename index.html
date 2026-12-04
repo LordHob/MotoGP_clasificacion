@@ -379,39 +379,41 @@ const CALENDAR = [
 ];
 
 const RIDERS = [
-  {name:"Marco Bezzecchi",       cc:"it", team:"Aprilia"},
-  {name:"Jorge Martín",          cc:"es", team:"Aprilia"},
-  {name:"Pedro Acosta",          cc:"es", team:"KTM"},
-  {name:"Marc Márquez",          cc:"es", team:"Ducati"},
-  {name:"Fabio Di Giannantonio", cc:"it", team:"Ducati VR46"},
-  {name:"Raúl Fernández",        cc:"es", team:"Aprilia Trackhouse"},
-  {name:"Ai Ogura",              cc:"jp", team:"Aprilia Trackhouse"},
-  {name:"Francesco Bagnaia",     cc:"it", team:"Ducati"},
-  {name:"Álex Márquez",          cc:"es", team:"Ducati Gresini"},
-  {name:"Fermín Aldeguer",       cc:"es", team:"Ducati Gresini"},
-  {name:"Franco Morbidelli",     cc:"it", team:"Ducati VR46"},
-  {name:"Luca Marini",           cc:"it", team:"Honda"},
-  {name:"Joan Mir",              cc:"es", team:"Honda"},
-  {name:"Diogo Moreira",         cc:"br", team:"Honda LCR"},
-  {name:"Johann Zarco",          cc:"fr", team:"Honda LCR"},
-  {name:"Brad Binder",           cc:"za", team:"KTM"},
-  {name:"Enea Bastianini",       cc:"it", team:"KTM Tech3"},
-  {name:"Maverick Viñales",      cc:"es", team:"KTM Tech3"},
-  {name:"Fabio Quartararo",      cc:"fr", team:"Yamaha"},
-  {name:"Alex Rins",             cc:"es", team:"Yamaha"},
-  {name:"Toprak Razgatlıoğlu",   cc:"tr", team:"Yamaha Pramac"},
-  {name:"Jack Miller",           cc:"au", team:"Yamaha Pramac"},
+  {name:"Marco Bezzecchi",       cc:"it", team:"Aprilia"}, // NUMERO 0
+  {name:"Jorge Martín",          cc:"es", team:"Aprilia"}, // NUMERO 1
+  {name:"Pedro Acosta",          cc:"es", team:"KTM"}, // NUMERO 2
+  {name:"Marc Márquez",          cc:"es", team:"Ducati"}, // NUMERO 3
+  {name:"Fabio Di Giannantonio", cc:"it", team:"Ducati VR46"}, // NUMERO 4
+  {name:"Raúl Fernández",        cc:"es", team:"Aprilia Trackhouse"}, // NUMERO 5
+  {name:"Ai Ogura",              cc:"jp", team:"Aprilia Trackhouse"}, // NUMERO 6
+  {name:"Francesco Bagnaia",     cc:"it", team:"Ducati"}, // NUMERO 7
+  {name:"Álex Márquez",          cc:"es", team:"Ducati Gresini"}, // NUMERO 8
+  {name:"Fermín Aldeguer",       cc:"es", team:"Ducati Gresini"}, // NUMERO 9
+  {name:"Franco Morbidelli",     cc:"it", team:"Ducati VR46"}, // NUMERO 10
+  {name:"Luca Marini",           cc:"it", team:"Honda"}, // NUMERO 11
+  {name:"Joan Mir",              cc:"es", team:"Honda"}, // NUMERO 12
+  {name:"Diogo Moreira",         cc:"br", team:"Honda LCR"}, // NUMERO 13
+  {name:"Johann Zarco",          cc:"fr", team:"Honda LCR"}, // NUMERO 14
+  {name:"Brad Binder",           cc:"za", team:"KTM"}, // NUMERO 15
+  {name:"Enea Bastianini",       cc:"it", team:"KTM Tech3"}, // NUMERO 16
+  {name:"Maverick Viñales",      cc:"es", team:"KTM Tech3"}, // NUMERO 17
+  {name:"Fabio Quartararo",      cc:"fr", team:"Yamaha"}, // NUMERO 18
+  {name:"Alex Rins",             cc:"es", team:"Yamaha"}, // NUMERO 19
+  {name:"Toprak Razgatlıoğlu",   cc:"tr", team:"Yamaha Pramac"}, // NUMERO 20
+  {name:"Jack Miller",           cc:"au", team:"Yamaha Pramac"}, // NUMERO 21
   // Pilotos sustitutos: solo corrieron las rondas indicadas en "rounds".
   // El resto de casillas quedan bloqueadas (no se les puede asignar puntos).
-  {name:"Lorenzo Savadori",      cc:"it", team:"Aprilia",       rounds:[4]},
-  {name:"Augusto Fernández",     cc:"es", team:"Yamaha",        rounds:[4,6,10]},
-  {name:"Iker Lecuona",          cc:"es", team:"Ducati Gresini",rounds:[8]},
-  {name:"Michele Pirro",         cc:"it", team:"Ducati Gresini",rounds:[1,7]},
-  {name:"Cal Crutchlow",         cc:"gb", team:"Honda LCR Castrol", rounds:[7,8,9,10,11,12]},
-  {name:"Jonas Folger",          cc:"de", team:"KTM Tech3",     rounds:[5]},
-  {name:"Pol Espargaró",         cc:"es", team:"KTM Tech3",     rounds:[12]},
-  {name:"Takaaki Nakagami",      cc:"jp", team:"Honda",     rounds:[15]},
-  {name:"Somkiat Chantra",       cc:"th", team:"Honda",     rounds:[16]},
+  {name:"Lorenzo Savadori",      cc:"it", team:"Aprilia",       rounds:[4]}, // NUMERO 22
+  {name:"Augusto Fernández",     cc:"es", team:"Yamaha",        rounds:[4,6,10]}, // NUMERO 23
+  {name:"Iker Lecuona",          cc:"es", team:"Ducati Gresini",rounds:[8,18,19,20,21]}, // NUMERO 24
+  {name:"Michele Pirro",         cc:"it", team:"Ducati Gresini",rounds:[1,7]}, // NUMERO 25
+  {name:"Cal Crutchlow",         cc:"gb", team:"Honda LCR Castrol", rounds:[7,8,9,10,11,12]}, // NUMERO 26
+  {name:"Jonas Folger",          cc:"de", team:"KTM Tech3",     rounds:[5]}, // NUMERO 27
+  {name:"Pol Espargaró",         cc:"es", team:"KTM Tech3",     rounds:[12, 22]}, // NUMERO 28
+  {name:"Takaaki Nakagami",      cc:"jp", team:"Honda",     rounds:[15]}, // NUMERO 29
+  {name:"Somkiat Chantra",       cc:"th", team:"Honda",     rounds:[16]}, // NUMERO 30
+  {name:"Jake Dixon",            cc:"gb", team:"Honda",     rounds:[20]}, // NUMERO 31
+  {name:"Aleix Espargaró",       cc:"es", team:"Honda",     round:[17]}, // NUMERO 32
 ];
 
 function flagImg(cc, alt){
@@ -801,7 +803,7 @@ const DEFAULT_RESULTS = {
   "29-15-gp": 13,
   "11-15-gp": 14,
   "13-15-gp": 15,
-     // Ronda 16
+    // Ronda 16
   "3-16-sp": 1,
   "13-16-sp": 2,
   "1-16-sp": 3,
@@ -826,7 +828,7 @@ const DEFAULT_RESULTS = {
   "30-16-gp": 13,
   "17-16-gp": 14,
   "10-16-gp": 15,
-    // Ronda 17
+  // Ronda 17
   "3-17-sp": 1,
   "6-17-sp": 2,
   "4-17-sp": 3,
@@ -851,6 +853,114 @@ const DEFAULT_RESULTS = {
   "14-17-gp": 13,
   "10-17-gp": 14,
   "19-17-gp": 15,
+  // Ronda 18 - Australia
+  "3-18-sp": 1,
+  "8-18-sp": 2,
+  "4-18-sp": 3,
+  "0-18-sp": 4,
+  "2-18-sp": 5,
+  "15-18-sp": 6,
+  "21-18-sp": 7,
+  "13-18-sp": 8,
+  "24-18-sp": 9,
+  // RONDA 19 - MALASIA
+  "2-19-sp": 1,
+  "3-19-sp": 2,
+  "0-19-sp": 3,
+  "6-19-sp": 4,
+  "4-19-sp": 5,
+  "7-19-sp": 6,
+  "15-19-sp": 7,
+  "13-19-sp": 8,
+  "16-19-sp": 9,
+  "3-19-gp": 1,
+  "2-19-gp": 2,
+  "8-19-gp": 3,
+  "6-19-gp": 4,
+  "16-19-gp": 5,
+  "0-19-gp": 6,
+  "11-19-gp": 7,
+  "4-19-gp": 8,
+  "15-19-gp": 9,
+  "10-19-gp": 10,
+  "18-19-gp": 11,
+  "19-19-gp": 12,
+  "7-19-gp": 13,
+  "17-19-gp": 14,
+  "24-19-gp": 15,
+  // RONDA 20 - QATAR
+  "3-20-sp": 1,
+  "4-20-sp": 2,
+  "1-20-sp": 3,
+  "5-20-sp": 4,
+  "14-20-sp": 5,
+  "2-20-sp": 6,
+  "6-20-sp": 7,
+  "16-20-sp": 8,
+  "24-20-sp": 9,
+  "0-20-gp": 1,
+  "3-20-gp": 2,
+  "5-20-gp": 3,
+  "6-20-gp": 4,
+  "16-20-gp": 5,
+  "2-20-gp": 6,
+  "1-20-gp": 7,
+  "4-20-gp": 8,
+  "14-20-gp": 9,
+  "24-20-gp": 10,
+  "10-20-gp": 11,
+  "9-20-gp": 12,
+  "17-20-gp": 13,
+  "31-20-gp": 14,
+ // RONDA 21 - PORTUGAL
+  "0-21-sp": 1,
+  "5-21-sp": 2,
+  "8-21-sp": 3,
+  "2-21-sp": 4,
+  "1-21-sp": 5,
+  "6-21-sp": 6,
+  "4-21-sp": 7,
+  "18-21-sp": 8,
+  "24-21-sp": 9,
+  "0-21-gp": 1,
+  "1-21-gp": 2,
+  "5-21-gp": 3,
+  "4-21-gp": 4,
+  "6-21-gp": 5,
+  "9-21-gp": 6,
+  "15-21-gp": 7,
+  "3-21-gp": 8,
+  "11-21-gp": 9,
+  "24-21-gp": 10,
+  "16-21-gp": 11,
+  "18-21-gp": 12,
+  "21-21-gp": 13,
+  "19-21-gp": 14,
+  "10-21-gp": 15,
+  // RONDA 22 - VALENCIA
+  "0-22-sp": 1,
+  "1-22-sp": 2,
+  "16-22-sp": 3,
+  "6-22-sp": 4,
+  "4-22-sp": 5,
+  "8-22-sp": 6,
+  "2-22-sp": 7,
+  "15-22-sp": 8,
+  "5-22-gp": 1,
+  "3-22-gp": 2,
+  "2-22-gp": 3,
+  "0-22-gp": 4,
+  "1-22-gp": 5,
+  "6-22-gp": 6,
+  "9-22-gp": 7,
+  "16-22-gp": 8,
+  "4-22-gp": 9,
+  "12-22-gp": 10,
+  "28-22-gp": 11,
+  "13-22-gp": 12,
+  "14-22-gp": 13,
+  "18-22-gp": 14,
+  "11-22-gp": 15,
 };
 
 /* ============ ESTADO ============ */
